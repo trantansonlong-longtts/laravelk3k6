@@ -1,0 +1,116 @@
+/* ============================================ */
+/* FOOTER STYLES               */
+/* ============================================ */
+
+/* --- Toàn bộ section của footer --- */
+.footer-section {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 80px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* --- Cột bên trái --- */
+.footer-left-content h2 {
+    font-size: 2.5rem; /* Tương đương 40px */
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.contact-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    font-size: 1.1rem; /* Tương đương 18px */
+}
+
+.contact-list li i {
+    font-size: 1.5rem; /* Tương đương 24px */
+    margin-right: 20px;
+    margin-top: 5px;
+    width: 25px; /* Giúp các dòng text thẳng hàng */
+}
+
+/* --- Cột bên phải --- */
+.footer-right-content {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 5px;
+}
+
+.footer-right-content h3 {
+    font-size: 1.25rem; /* Tương đương 20px */
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form-group label {
+    display: none; /* Ẩn label đi vì đã có placeholder */
+}
+
+/* --- Dấu sao bắt buộc (*) --- */
+.required-star {
+    color: #ff4d4d;
+    position: absolute;
+    top: 15px;
+    left: -15px; /* Đặt dấu sao bên ngoài input field */
+}
+
+/* --- Input fields --- */
+.form-control {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 15px;
+    color: #000;
+    height: 50px;
+}
+
+.form-control::placeholder { /* Giả lập label bên trong input */
+    color: #888;
+}
+
+/* Thêm placeholder để thay thế label */
+#name::placeholder { content: 'Name'; }
+#phone::placeholder { content: 'Phone Number'; }
+#email::placeholder { content: 'Email'; }
+
+
+/* --- Nút Submit --- */
+.btn-submit {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    padding: 10px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* --- Responsive cho màn hình nhỏ --- */
+@media (max-width: 991.98px) {
+    .footer-left-content {
+        margin-bottom: 50px;
+        text-align: center;
+    }
+    
+    .contact-list li {
+        justify-content: center;
+    }
+}
